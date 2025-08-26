@@ -1,0 +1,63 @@
+.home-container {
+  position: relative;
+  height: 100vh;
+  background-image: url('https://images3.alphacoders.com/871/871082.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* Dark overlay for text contrast */
+}
+
+.home-content {
+  position: relative;
+  z-index: 10;
+  color: white;
+  padding: 20px;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #ff6b35, #f7931e, #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.lead {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 14px 35px;
+  font-weight: 600;
+  border-radius: 50px;
+  background: #ff6b35;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 20px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.home-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.7);
+}

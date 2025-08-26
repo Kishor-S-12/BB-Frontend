@@ -1,0 +1,47 @@
+.player-page {
+  background: #111; /* Full dark background */
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+.player-page h1 {
+  color: #fff; /* White heading */
+  margin-top: 40px; /* Push down from navbar */
+  margin-bottom: 40px; /* Space below heading */
+  text-align: center;
+}
+
+.player-card {
+  background: rgba(255, 255, 255, 0.08); /* Glass effect */
+  border-radius: 16px;
+  padding: 20px;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.player-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.player-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffd700; /* Golden highlight */
+}
+
+.player-detail {
+  font-size: 1rem;
+  color: #f1f1f1;
+  margin-bottom: 6px;
+}
+
+.player-team {
+  font-size: 0.95rem;
+  color: #ff6b35; /* Orange for team name */
+  font-weight: 600;
+}

@@ -1,0 +1,60 @@
+/* Full-screen dark background */
+.news-page {
+  background: #0d0d0d;
+  min-height: 100vh;
+  padding-top: 100px; /* space for navbar */
+  color: white;
+}
+
+/* News Card Design */
+.news-card {
+  display: flex;
+  flex-direction: row;
+  background: #1e1e1e;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid #f7931e; /* Orange border (theme) */
+}
+
+.news-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* News Image */
+.news-image {
+  width: 250px;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* News Content */
+.news-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.news-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #f7931e; /* Theme color */
+}
+
+.news-description {
+  color: #ddd;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .news-card {
+    flex-direction: column;
+  }
+
+  .news-image {
+    width: 100%;
+    height: 200px;
+  }
+}

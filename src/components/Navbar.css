@@ -1,0 +1,31 @@
+.custom-navbar {
+  background: #2c2c2c; /* Dark grey */
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 0.4rem 0; /* Reduced padding */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: background 0.3s ease, padding 0.3s ease;
+}
+
+.navbar-brand {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem; /* Reduced from 1.8rem */
+  background: linear-gradient(90deg, #ff6b35, #f7931e, #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.custom-nav-link {
+  font-weight: 500;
+  font-size: 0.95rem; /* Slightly smaller */
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.custom-nav-link:hover {
+  color: #ffd700 !important;
+  transform: scale(1.05);
+  text-shadow: 0 2px 8px rgba(255, 215, 0, 0.7);
+}

@@ -1,0 +1,56 @@
+.match-page {
+  background: #0d0d0d;
+  min-height: 100vh;
+  padding: 60px 20px;
+  color: white;
+}
+
+.match-page h1 {
+  color: #fff;
+  margin-bottom: 40px;
+}
+
+.match-card {
+  background: #1e1e1e;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid #f7931e;
+}
+
+.match-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.team-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.vs-text {
+  color: #f7931e;
+  font-weight: bold;
+  margin: 8px 0;
+  font-size: 1.1rem;
+}
+
+.match-detail {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
+.match-time {
+  font-size: 1rem;
+  color: #f7931e;
+  font-weight: 600;
+}
+
+.match-city {
+  font-size: 1rem;
+  color: #f7931e;
+  font-weight: 600;
+}
